@@ -1,0 +1,189 @@
+.book-ride-page {
+  padding: 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.page-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 32px;
+}
+
+.booking-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.fare-placeholder {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.fare-icon {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.fare-placeholder p {
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+.fare-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.fare-breakdown {
+  background-color: rgba(0, 0, 0, 0.02);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+body.dark-mode .fare-breakdown {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.fare-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.fare-row:last-child {
+  border-bottom: none;
+}
+
+.fare-row.total {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary-color);
+  padding-top: 16px;
+  margin-top: 8px;
+  border-top: 2px solid var(--primary-color);
+}
+
+.booking-status {
+  padding: 20px;
+  background-color: rgba(33, 150, 243, 0.1);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.status-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.status-item.success {
+  color: var(--success-color);
+}
+
+.status-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(33, 150, 243, 0.2);
+  border-top-color: var(--accent-color);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+.status-icon {
+  font-size: 48px;
+}
+
+.status-item p {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.info-card {
+  margin-top: 32px;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.step-item {
+  text-align: center;
+}
+
+.step-number {
+  width: 50px;
+  height: 50px;
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0 auto 16px;
+}
+
+.step-item h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.step-item p {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .book-ride-page {
+    padding: 16px;
+  }
+
+  .booking-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .steps-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.book-ride-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.booking-form-card,
+.fare-card {
+  height: 100%;
+}
+
+.distance-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 193, 7, 0.15);
+  border: 1px solid rgba(255, 193, 7, 0.4);
+  color: var(--text-primary);
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.distance-badge strong {
+  color: var(--primary-color);
+}

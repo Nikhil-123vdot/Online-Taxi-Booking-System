@@ -1,0 +1,172 @@
+.payment-page {
+  padding: 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.payment-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.payment-option:hover {
+  border-color: var(--primary-color);
+  background-color: rgba(255, 193, 7, 0.05);
+}
+
+.payment-option input[type="radio"] {
+  cursor: pointer;
+}
+
+.payment-option span {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.card-form {
+  margin-top: 24px;
+}
+
+.wallet-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.cash-info {
+  margin-top: 24px;
+  padding: 20px;
+  background-color: rgba(255, 193, 7, 0.1);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.cash-info p {
+  color: var(--text-primary);
+  font-size: 16px;
+}
+
+.saved-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.saved-card-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.02);
+  border-radius: 8px;
+  border: 2px solid var(--border-color);
+}
+
+body.dark-mode .saved-card-item {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.card-info {
+  flex: 1;
+}
+
+.card-brand {
+  font-weight: 700;
+  color: var(--text-primary);
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.card-number {
+  font-size: 18px;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  letter-spacing: 2px;
+}
+
+.card-expiry {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.transaction-card {
+  margin-top: 32px;
+}
+
+.transactions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background-color: rgba(0, 0, 0, 0.02);
+  border-radius: 8px;
+}
+
+body.dark-mode .transaction-item {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.transaction-desc {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.transaction-date {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.transaction-amount {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--danger-color);
+}
+
+.transaction-amount.credit {
+  color: var(--success-color);
+}
+
+@media (max-width: 768px) {
+  .payment-page {
+    padding: 16px;
+  }
+
+  .payment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .saved-card-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
